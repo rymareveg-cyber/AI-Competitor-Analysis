@@ -1,0 +1,49 @@
+# Environment variables (ВАЖНО: не загружать API ключи!)
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Builds / binaries
+dist/
+build/
+*.exe
+*.spec
+
+# Data folder (может содержать конфиденциальные данные конкурентов)
+data/
+!data/README.md
+
+# History
+history.json
+
+# Logs
+*.log
+logs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Desktop app artifacts
+desktop/build/
+desktop/dist/
+desktop/*.spec
